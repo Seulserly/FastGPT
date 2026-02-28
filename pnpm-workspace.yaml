@@ -1,0 +1,7 @@
+packages:
+  - packages/*
+  - projects/app
+  - projects/marketplace
+  - projects/mcp_server
+  - scripts/icon
+  - sdk/*
